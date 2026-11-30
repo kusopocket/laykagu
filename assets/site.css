@@ -235,6 +235,9 @@ main { display: block; }
   color: var(--ink);
 }
 .button.primary, .button.pending { background: var(--ink); color: var(--linen); }
+/* App Store のバッジ。まわりの余白（高さの 1/4 = 12px）は .actions の gap で取る */
+.store-badge { display: inline-flex; }
+.store-badge img { display: block; width: auto; height: 48px; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
 
 /* できること：項目名と説明の静かな一覧 */
