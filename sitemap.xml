@@ -70,4 +70,12 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/releases/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/releases/"/>
   </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/guide/sofa-entrance-fit/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
 </urlset>
