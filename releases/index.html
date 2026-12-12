@@ -11,6 +11,7 @@
 <link rel="canonical" href="https://kusopocket.github.io/laykagu/releases/">
 <link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/releases/">
 <link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/releases/">
+<link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/releases/">
 <link rel="alternate" hreflang="x-default" href="https://kusopocket.github.io/laykagu/en/releases/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LayKagu">
@@ -39,12 +40,53 @@
 <li><a href="../support/">サポート</a></li>
       </ul>
     </nav>
-    <a class="lang" href="../en/releases/" hreflang="en" lang="en">English</a>
+    <div class="langs" role="group" aria-label="言語">
+<a class="lang" href="../en/releases/" hreflang="en" lang="en">English</a>
+<a class="lang" href="../hi/releases/" hreflang="hi" lang="hi">हिन्दी</a>
+    </div>
   </div>
 </header>
 <main id="main">
 <article class="prose">
 <h1>リリースノート</h1>
+
+<h2 id="v1-1">バージョン 1.1</h2>
+<h3>測らずに作った間取りでも、家具が入るかを決めやすく</h3>
+<ul>
+  <li>間取り図の帖数から縮尺を決めたときは、その誤差を見込んで、配置チェックで「ぎりぎり」の家具を知らせます</li>
+  <li>ぎりぎりの家具があると、内見で測る所（「寝室の窓のある壁から反対の壁まで」など）を一覧にします。コピーや PDF にも載せられます</li>
+  <li>測った長さを入れると、間取り全体の縮尺を決め直します（1 回の取り消しで戻せます）</li>
+</ul>
+<h3>間取り図の読み取りの確認・修正</h3>
+<ul>
+  <li>図を拡大・スクロールして確かめられます</li>
+  <li>2 点を選んで長さを入れ、縮尺を決められます</li>
+  <li>L 字や角が斜めの部屋、斜めの壁に直せます</li>
+  <li>VoiceOver で、候補から部屋や壁を選べます</li>
+</ul>
+<h3>配置と間取りの編集</h3>
+<ul>
+  <li>「部屋へ移る」ボタンで、3D と 2D の表示を選んだ部屋へ移せます</li>
+  <li>2D で家具を 2 つ以上選ぶと、全体を囲む枠を出します</li>
+  <li>配置チェックの印が重なるときは、1 つにまとめて数を出します</li>
+  <li>「〇〇に置く」で、部屋の中央がふさがっていれば、近くの空いている所に置きます</li>
+  <li>間取りエディタで、選んだ壁の外側に部屋を足したり、続く辺と分けて部屋の角を動かしたりできます</li>
+</ul>
+<h3>取り込み</h3>
+<ul>
+  <li>URL から家具を足すとき、商品名から種類を当てやすくし、サイズ違いの表や選択肢も候補にしました。色は商品の写真から取ります</li>
+  <li>物件ページの画像から、間取り図らしいものを先に出します</li>
+</ul>
+<h3>そのほか</h3>
+<ul>
+  <li>ヒンディー語に対応しました</li>
+  <li>起動の画面を新しくしました</li>
+  <li>英語の表示を見直しました</li>
+  <li>小さなボタンを押しやすくし、iPad では間取り図の読み取りの確認・修正の画面を広くしました</li>
+  <li>2D から 3D の表示に戻したとき、3D が真っ黒になることがあった問題を直しました</li>
+  <li>アプリを入れ直したとき、消したサンプルが iCloud のデータと一緒に戻ってくることがあった問題を直しました</li>
+  <li>間取り図の部屋の読み取りで、届いた Private Cloud Compute の答えを取りこぼさないようにしました</li>
+</ul>
 
 <h2 id="v1-0">バージョン 1.0</h2>
 <p>最初のバージョンです。</p>

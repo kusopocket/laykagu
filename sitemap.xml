@@ -4,21 +4,25 @@
     <loc>https://kusopocket.github.io/laykagu/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/features/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/features/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/features/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/faq/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/faq/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/support/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/support/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/support/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/privacy/</loc>
@@ -34,26 +38,31 @@
     <loc>https://kusopocket.github.io/laykagu/releases/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/releases/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/releases/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/releases/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/en/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/en/features/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/features/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/features/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/en/faq/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/faq/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/en/support/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/support/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/support/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/en/privacy/</loc>
@@ -69,10 +78,53 @@
     <loc>https://kusopocket.github.io/laykagu/en/releases/</loc>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/releases/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/releases/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/releases/"/>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/"/>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/hi/features/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/features/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/features/"/>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/hi/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/faq/"/>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/hi/support/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/support/"/>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/hi/releases/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kusopocket.github.io/laykagu/releases/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kusopocket.github.io/laykagu/en/releases/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://kusopocket.github.io/laykagu/hi/releases/"/>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/guide/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/guide/six-tatami-size/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/guide/naiken-measure-points/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://kusopocket.github.io/laykagu/guide/fridge-washer-space/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://kusopocket.github.io/laykagu/guide/sofa-entrance-fit/</loc>
